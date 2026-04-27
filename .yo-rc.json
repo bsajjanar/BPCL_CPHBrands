@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "bpcl-brand",
+    "libraryId": "bb6d8a2a-d91d-4754-b483-428341321b40",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "bpcl-brand",
+    "solutionShortDescription": "bpcl-brand description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
